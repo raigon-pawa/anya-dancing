@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/logo.svg" width="128" alt="anya-dancing logo">
+</p>
+
 # Anya Dancing - Private Server Music Bot.
 Anya Dancing to background music in discord of course.
 
